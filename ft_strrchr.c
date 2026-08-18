@@ -27,20 +27,3 @@ char	*ft_strrchr(const char *s, int c)
 		return ((char *)&s[ft_strlen(s)]);
 	return (NULL);
 }
-/*
-#include <stdio.h>
-
-int	main(void)
-{
-	char	*s;
-	char	c;
-	char	*result;
-
-	s = "oumaima";
-	c = 'a';
-	result = ft_strrchr(s,c);
-	//char *result1 = strrchr(s,c);
-	printf("%s\n",result);
-	//printf("%s\n",result1);
-}
-*/

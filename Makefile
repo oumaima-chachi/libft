@@ -31,5 +31,5 @@ fclean: clean
 
 re: fclean all
 
-bonus: $(BNS) $(OBNS)
-	ar rcs $(NAME) $(BNS) $(OBNS)
+bonus: $(OBJS) $(OBNS)
+	ar rcs $(NAME) $(OBJS) $(OBNS)
